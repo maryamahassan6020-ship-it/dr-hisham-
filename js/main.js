@@ -1,6 +1,7 @@
 // ===== EDIT THESE DETAILS =====
 var PHONE = "20XXXXXXXXXX"; // clinic mobile with country code, no + or spaces (WhatsApp and SMS booking)
 var PHONE_SHOWN = "";       // shown in the top bar and footer, e.g. "0100 000 0000"
+                         //(i will comeback after doctor approved )
 var CLINICS = [
   {
     en: "Top Clinics",
